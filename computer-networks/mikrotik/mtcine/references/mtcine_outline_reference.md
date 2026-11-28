@@ -1,6 +1,13 @@
-# Learning and Exam Preparation Reference
+# MTCINE Curriculum Reference
+
+## Source Information
+- **Source:** MikroTik Official MTCINE Training Outline
+- **Source URL:** https://i.mt.lv/cdn/training_pdf/mtcine_outline_2020154114220.pdf
+- **Curriculum Revision:** Official 3-module MTCINE outline (revision date not stated in PDF header)
+- **Last Verified:** 2026-11-28
+- **Role in Skill Architecture:** Defines the authoritative curriculum boundary (Modules 1–3). Technical behavior and CLI syntax are governed by official MikroTik RouterOS documentation; generation workflows and rubrics are defined in `SKILL.md`.
+
 ## Official MTCINE Outline Modules
-Follow the official MikroTik Certified Inter-Networking Engineer (MTCINE) outline on this [URL](https://i.mt.lv/cdn/training_pdf/mtcine_outline_2020154114220.pdf).
 
 **1. BGP**
 - Autonomous System (AS) and Border Gateway Protocol (BGP) definition
@@ -14,7 +21,6 @@ Follow the official MikroTik Certified Inter-Networking Engineer (MTCINE) outlin
 - BGP best path selection algorithm
 - BGP prefix attributes and their usage
 - BGP route reflectors and confederations
-<br>
 
 **2. MPLS**
 - MPLS basics
@@ -30,7 +36,6 @@ Follow the official MikroTik Certified Inter-Networking Engineer (MTCINE) outlin
 - VRF and route leaking
 - BGP based layer3 tunnels (L3VPN)
 - OSPF as CE-PE protocol
-<br>
 
 **3. Traffic Engineering**
 - Traffic engineering definition and its operation
